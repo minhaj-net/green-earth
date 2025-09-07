@@ -18,10 +18,18 @@
       rel="stylesheet"
       type="text/css"
     />
+    <!-- Font awesome CDN here -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
   </head>
   <body>
     <header>
-      <nav class="bg-[#15803d] p-3 w-11/12 mx-auto py-0">
+      <nav class="bg-[#15803d] p-3 mx-auto py-0">
         <div class="navbar">
           <div class="navbar-start">
             <div class="dropdown">
@@ -74,7 +82,9 @@
         </div>
       </nav>
 
-      <section class="w-11/12 mx-auto flex bg-[#cff0dc] p-3 md:p-0">
+      <section
+        class="mx-auto flex justify-between items-center bg-[#cff0dc] p-3 md:p-0"
+      >
         <div class="md:block hidden">
           <img src="./assets/hero-leaf1.png" alt="" />
         </div>
@@ -99,7 +109,78 @@
         </div>
       </section>
     </header>
-    <main></main>
+    <main class="bg-[#EDEDED]">
+      <h2
+        class="text-[#1f2937] font-semibold text-3xl w-11/12 mx-auto bg-white text-center py-4"
+      >
+        Choose Your Trees
+      </h2>
+      <section class="w-11/12 mx-auto grid grid-cols-12 gap-4">
+        <section class="h-full max-h-[500px] bg-white col-span-2">
+          <h3 class="font-medium text-xl p-1">Category</h3>
+          <div id="cetegory-container">
+            <button
+              onclick="loadAllTrees()"
+              class="btn btn-wide !border-none hover:bg-[#15803D]"
+            >
+              All Trees
+            </button>
+          </div>
+        </section>
+        <section
+          id="all-card-container"
+          class="h-full bg-white col-span-8 grid grid-cols-3"
+        >
+          <!-- frist card -->
+
+          <!-- secound card here -->
+          <!-- <div class="w-[266px] h-[382px] rounded-xl p-3">
+            <div class="flex justify-center items-center mb-3">
+              <img
+                class="w-[260px] h-[186px] rounded-md"
+                src="./assets/mango-min.jpg"
+                alt=""
+              />
+            </div>
+            <h3 class="font-semibold text-[14px] text-[#1F2937]">Mango Tree</h3>
+            <p class="text-[12px] text-gray-500 mb-2">
+              A fast-growing tropical tree that produces delicious, juicy
+              mangoes during summer. Its dense green
+            </p>
+            <span class="flex justify-between items-center">
+              <button class="btn !bg-[#dcfce7] !rounded-lg">Fruit Tree</button>
+              <h4><i class="fa-solid fa-bangladeshi-taka-sign"></i>500</h4>
+            </span>
+            <button class="btn btn-block !rounded-full !bg-[#15803D] mt-2">
+              Add to Cart
+            </button>
+          </div> -->
+          <!-- third card here -->
+          <!-- <div class="w-[266px] h-[382px] rounded-xl p-3">
+            <div class="flex justify-center items-center mb-3">
+              <img
+                class="w-[260px] h-[186px] rounded-md"
+                src="./assets/mango-min.jpg"
+                alt=""
+              />
+            </div>
+            <h3 class="font-semibold text-[14px] text-[#1F2937]">Mango Tree</h3>
+            <p class="text-[12px] text-gray-500 mb-2">
+              A fast-growing tropical tree that produces delicious, juicy
+              mangoes during summer. Its dense green
+            </p>
+            <span class="flex justify-between items-center">
+              <button class="btn !bg-[#dcfce7] !rounded-lg">Fruit Tree</button>
+              <h4><i class="fa-solid fa-bangladeshi-taka-sign"></i>500</h4>
+            </span>
+            <button class="btn btn-block !rounded-full !bg-[#15803D] mt-2">
+              Add To cart
+            </button>
+          </div> -->
+        </section>
+        <section class="h-[600px] border-2 bg-white col-span-2"></section>
+      </section>
+    </main>
     <footer></footer>
     <script src="./script/index.js"></script>
   </body>
