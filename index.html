@@ -118,7 +118,7 @@
       >
         Choose Your Trees
       </h2>
-      <section class="w-11/12 mx-auto grid md:grid-cols-12 gap-4">
+      <section class="w-11/12 mx-auto grid md:grid-cols-12  gap-4 bg-white">
         <section class="w-full max-h-[500px] bg-white col-span-12  md:col-span-2">
           <h3 class="font-medium text-xl p-1">Category</h3>
           <div id="cetegory-container">
@@ -128,15 +128,28 @@
             >
               All Trees
             </button>
+            
           </div>
         </section>
         <section
           id="all-card-container"
-          class="bg-white md:col-span-8 grid col-span-12 md:grid-cols-3"
+          class="bg-white h-full  grid col-span-12 md:grid-cols-3 md:col-span-8"
         >
+          <div class="flex justify-center items-center col-span-full ">
+            <div><span class="loading loading-dots loading-xl"></span></div> 
+          </div>
       </section>
       <!-- all card was this here -->
-        <section  class="h-[600px] border-2 border-red-600 bg-white col-span-12  md:col-span-2"></section>
+        <section id="cart-here"  class=" max-h-[600px]  bg-white col-span-12  md:col-span-2">
+          <h2 class="text-[#000000] font-semibold text-2xl">Your Cart</h2>
+          <div id="add-to-card-btn">
+
+          </div>
+             <div  class="flex justify-between items-center mt-4 mx-3 "> 
+              <p>Total :</p>
+              <h5><i class="fa-solid fa-bangladeshi-taka-sign"></i><span id="total-price">0</span></h5>
+            </div>
+        </section>
       </section>
       <!-- About section container here -->
       <section class="about-the-campaign md:w-7/12 mx-auto mt-20">
