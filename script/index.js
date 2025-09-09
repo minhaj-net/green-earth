@@ -113,7 +113,8 @@ const allCatContainer = document.getElementById("all-card-container");
 allCatContainer.addEventListener("click", (e) => {
   if (e.target.innerText === "Add to Cart") {
     handleAddToCart(e);
-
+    const cardName = e.target.parentNode.childNodes[3].innerText;
+    alert(cardName + " has been added to the cart.");
     // console.log(addBtn);
     /*
     const totalPrice = document.getElementById("total-price").innerText;
@@ -138,8 +139,8 @@ const displayCradDetails = (details) => {
   const detailsContainer = document.getElementById("details-container");
   detailsContainer.innerHTML = `
   <h3 class="font-bold text-xl mb-3 ">${details.name}</h3>
-            <div class="p-3 mb-2 ">
-                <img class="w-full h-[190px] rounded-xl" src="${details.image}" alt="">
+            <div class="p-3 mb-2 w-full h-[240px] ">
+                <img class="w-full h-full rounded-xl" src="${details.image}" alt="">
             </div>
               <h4 class=" mb-2 font-normal text-md"><span class="font-semibold text-md">Category</span> : ${details.category} </h4>
               <h4 class="mb-2"><span class="font-semibold text-md">Price</span>: <span></span>  <i class="fa-solid fa-bangladeshi-taka-sign"></i>${details.price}</h4>
