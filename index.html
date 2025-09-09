@@ -118,8 +118,11 @@
       >
         Choose Your Trees
       </h2>
-      <section class="w-11/12 mx-auto grid md:grid-cols-12 gap-4 bg-white">
-        <section class="w-full max-h-[500px] bg-white col-span-12 mb-6 md:mb-0   md:col-span-2">
+
+      <!-- card section -->
+      <section class="w-11/12 mx-auto grid md:grid-cols-12 gap-4 md:bg-white ">
+        <!-- Left side section of card-->
+        <section class="w-full max-h-[500px] bg-white col-span-12 mb-6 md:mb-0 p-4 md:col-span-2">
           <h3 class="font-medium text-xl p-1">Category</h3>
           <div id="cetegory-container">
             <button
@@ -131,21 +134,22 @@
             
           </div>
         </section>
+        <!-- center  section of card-->
         <section
           id="all-card-container"
-          class="bg-white h-full  grid col-span-12 md:grid-cols-3 md:col-span-8"
+          class="  h-full  gap-4 grid col-span-12 md:grid-cols-3 md:col-span-8"
         >
           <div class="flex justify-center items-center col-span-full ">
             <div><span class="loading loading-dots loading-xl"></span></div> 
           </div>
       </section>
-      <!-- all card was this here -->
-        <section id="cart-here"  class=" max-h-[600px]  bg-white col-span-12  md:col-span-2">
+     <!-- Right side section of card-->
+        <section id="cart-here"  class=" max-h-[600px]  bg-white col-span-12 p-3 md:col-span-2">
           <h2 class="text-[#000000] font-semibold text-2xl">Your Cart</h2>
           <div id="add-to-card-btn">
 
           </div>
-             <div  class="flex justify-between items-center mt-4 mx-3 "> 
+             <div  class="flex justify-end items-center mt-4 mx-3 "> 
               <p>Total :</p>
               <h5><i class="fa-solid fa-bangladeshi-taka-sign"></i><span id="total-price">0</span></h5>
             </div>

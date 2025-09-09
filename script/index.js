@@ -46,7 +46,7 @@ const displayAllCard = (cards) => {
     // console.log(card.id);
     const cardElement = document.createElement("div");
     cardElement.innerHTML = `
-      <div id="${card.id}" class="w-full h-full rounded-xl p-3">
+      <div id="${card.id}" class="w-full h-full mb-3 bg-white rounded-xl p-3">
             <div class="flex w- justify-center 
             items-center mb-3  w-full h-[200px] 
             rounded-lg">
@@ -85,7 +85,7 @@ const displayCardCategory = (plants) => {
   plants.forEach((plant) => {
     const newEl = document.createElement("div");
     newEl.innerHTML = `
-    <div id="${plant.id}" class="w-full h-full rounded-xl p-3 shadow-lg">
+    <div id="${plant.id}" class="w-full h-full mb-3 bg-white rounded-xl p-3 shadow-lg">
             <div class="flex justify-center  items-center w-full h-[200px] rounded-lg mb-3">
                 <img class="w-full h-full rounded-lg" src="${plant.image}" alt="">
             </div>
@@ -139,7 +139,7 @@ const displayCradDetails = (details) => {
   const detailsContainer = document.getElementById("details-container");
   detailsContainer.innerHTML = `
   <h3 class="font-bold text-xl mb-3 ">${details.name}</h3>
-            <div class="p-3 mb-2 w-full h-[240px] ">
+            <div class="p-3 mb-2 w-full h-[240px]">
                 <img class="w-full h-full rounded-xl" src="${details.image}" alt="">
             </div>
               <h4 class=" mb-2 font-normal text-md"><span class="font-semibold text-md">Category</span> : ${details.category} </h4>
